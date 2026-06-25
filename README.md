@@ -2,4 +2,4 @@ Initial Documente
 
 This is part of my first demo
 
-So this is what happens when you do not pay attention to typing classes
+Small progress incrementally ammount to big results down the line
